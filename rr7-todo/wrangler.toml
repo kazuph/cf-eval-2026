@@ -1,0 +1,9 @@
+name = "rr7-todo"
+compatibility_date = "2024-11-12"
+main = "./dist/worker.js"
+assets = { binding = "ASSETS", directory = "./build/client" }
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cf-eval-todo-rr7"
+database_id = "341275f1-03da-43e2-99d4-f7b5d2076450"

@@ -1,0 +1,30 @@
+{
+	"name": "hono-todo",
+	"version": "0.0.0",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev --port 25174",
+		"build": "vite build --mode client && vite build",
+		"preview": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"@cloudflare/workers-types": "^4.20260108.0",
+		"@hono/vite-dev-server": "^0.24.0",
+		"@playwright/test": "^1.57.0",
+		"drizzle-kit": "^0.31.8",
+		"typescript": "^5.5.2",
+		"vite": "^7.3.1",
+		"vite-ssr-components": "^0.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.57.0"
+	},
+	"dependencies": {
+		"drizzle-orm": "^0.45.1",
+		"hono-typed-rest": "^0.3.1"
+	}
+}

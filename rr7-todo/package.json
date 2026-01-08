@@ -1,0 +1,38 @@
+{
+  "name": "rr7-todo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "react-router build && esbuild server/index.ts --bundle --platform=neutral --target=es2022 --format=esm --outfile=dist/worker.js --main-fields=module,main --conditions=worker",
+    "dev": "react-router dev",
+    "start": "wrangler dev",
+    "typecheck": "react-router typegen && tsc"
+  },
+  "dependencies": {
+    "@react-router/cloudflare": "^7.12.0",
+    "drizzle-orm": "^0.45.1",
+    "hono": "^4.11.3",
+    "hono-typed-rest": "^0.3.1",
+    "isbot": "^5.1.31",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router": "7.12.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260108.0",
+    "@esbuild-plugins/node-globals-polyfill": "^0.2.3",
+    "@playwright/test": "^1.57.0",
+    "@react-router/dev": "7.12.0",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/node": "^22.19.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "drizzle-kit": "^0.31.8",
+    "esbuild": "^0.27.2",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vite-tsconfig-paths": "^5.1.4",
+    "wrangler": "^4.57.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1767838078524,
+      "tag": "0000_even_speed",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1767838174925,
+      "tag": "0001_bored_dragon_man",
+      "breakpoints": true
+    }
+  ]
+}

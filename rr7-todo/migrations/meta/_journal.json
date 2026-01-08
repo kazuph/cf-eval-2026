@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1767838077730,
+      "tag": "0000_conscious_unus",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1767838171197,
+      "tag": "0001_lively_timeslip",
+      "breakpoints": true
+    }
+  ]
+}
